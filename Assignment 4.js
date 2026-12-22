@@ -1,6 +1,7 @@
 /*Brittany Clayton 
 Assignment 4: Practice JavaScript Functions
 This file contains four different functions using JavaScript. Note: There are two pairs of functions: one pair deals with numerical variables and the other pair deals with text strings. These functions are some of the most commonly-used functions in JavaScript. Note: Each function presents two different test calls. 
+Note: This file was tested repeatedly using command prompt to ensure that the four functions ran correctly. 
 */ 
 
 // Task 1: Calculating the minimum of three numbers
@@ -58,7 +59,6 @@ return count;
 //Test cases for the validity of this function 
 console.log(checkForCharOccurrence("octatonic", "o"));
 console.log(checkForCharOccurrence("refrigerator", "r"));
-
 
 /*
 I used chatgpt to learn about the difference between returning and displaying a value in a function. 
