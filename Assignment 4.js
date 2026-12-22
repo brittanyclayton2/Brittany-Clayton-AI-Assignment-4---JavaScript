@@ -1,9 +1,6 @@
-/*
-Brittany Clayton 
-AI Apprenticeship bi-weekly assignment 4 - JavaScript Function Practice 
-This file contains four commonly-used JavaScript functions. Two are mathematical while the others use string methods. 
-*/
-/Task 1: Math.min/      
+
+
+// Task 1: Calculating the minimum of three numbers
 function calculateMinimum(a, b, c) {
     let minimum = a;
     if (b < minimum) { 
@@ -14,9 +11,12 @@ function calculateMinimum(a, b, c) {
 } 
 return minimum;
  }
+ 
+ // Test calls below
 console.log(calculateMinimum(15, 35, 49));
 console.log(calculateMinimum(44, 41, 35));
-/task 2: math.max/
+
+//Task 2: Calculating the maximum of three numbers: calculateMaximum
 function calculateMaximum(a, b, c) {
     let maximum = a;
     if (b > maximum) {
@@ -28,33 +28,33 @@ if (c > maximum) {
 return maximum ; 
 }
 
+// Test calls below
 console.log(calculateMaximum(82, 74, 98));
+console.log(calculateMaximum(105, 109, 274));
 
-/Task 3: addArticle (single English words)/ 
+//Task 3: Adding Articles 
 function addArticle(word) {
     let firstLetter = word.charAt(0).toLowerCase();
     if ("aeiou".includes(firstLetter)) {
         return "an " + word } else {
             return "a " + word }
         }
+        
         console.log(addArticle("satsuma"));
            console.log(addArticle("array"));
-
-           /Task 4: checkForCharOccurrence/
-function checkForCharOccurrence (word, character) {
+           
+function checkForCharOccurrence(word, character) {
     let count = 0;
-    for (let letter of word) { 
-if (letter === character) {
-    count ++ ; 
-}
+    for (let letter of word) {
+        if (letter === character) {
+            count++;
+        }
     }
-    return count;
+return count;
 }
- console.log(checkForCharOccurrence ("refrigerator", "r"));
- console.log(checkForCharOccurrence ("octatonic", "o"));
 
-
-        
+console.log(checkForCharOccurrence("octatonic", "o"));
+console.log(checkForCharOccurrence("refrigerator", "r"));
 
 
 
